@@ -1,0 +1,3 @@
+current directory: /Users/andreism/me/hitchens/vendor/bundle/ruby/3.3.0/gems/google-protobuf-3.25.8/ext/google/protobuf_c
+/Users/andreism/.rbenv/versions/3.3.12/bin/ruby -rrubygems /Users/andreism/me/hitchens/vendor/bundle/ruby/3.3.0/gems/rake-12.3.3/exe/rake RUBYARCHDIR\=/Users/andreism/me/hitchens/vendor/bundle/ruby/3.3.0/extensions/arm64-darwin-23/3.3.0/google-protobuf-3.25.8 RUBYLIBDIR\=/Users/andreism/me/hitchens/vendor/bundle/ruby/3.3.0/extensions/arm64-darwin-23/3.3.0/google-protobuf-3.25.8
+Skipping build of FFI; `gem install ffi-compiler` to enable.

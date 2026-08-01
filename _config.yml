@@ -13,18 +13,33 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Hitchens
-email: hello@patdryburgh.com
+title: Marko Andreis
+author: Marko Andreis
+email: ismarkoandre@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  An inarguably well-designed Jekyll theme.
-baseurl: "/hitchens" # the subpath of your site, e.g. /blog
-url: "https://patdryburgh.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-icon: /assets/images/icon-512.png
-twitter_username: patdryburgh
-github_username:  patdryburgh
+  Marko Andreis - Personal blog about software engineering, technology, football, and life experiences. Sharing thoughts on programming, books, and ideas.
+baseurl: "" # For custom domain deployment
+url: "https://marko.andreis.blog" # the base hostname & protocol for your site, e.g. http://example.com
+icon: logo.png
+lang: en_US
+
+# Social media links for SEO
+social:
+  name: Marko Andreis
+  links:
+    - https://www.linkedin.com/in/marko-andreis/
+    - https://github.com/ismandre
+    - https://goodreads.com/marko-andreis
+
+github_username: ismandre
 
 # Build settings
 markdown: kramdown
+permalink: /:slug.html
+
+# SASS settings
+sass:
+  style: compressed
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
@@ -40,6 +55,9 @@ markdown: kramdown
 
 plugins:
   - jekyll-paginate
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
-paginate: 3
+paginate: 10
 paginate_path: "/page/:num/"

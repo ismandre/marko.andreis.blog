@@ -1,0 +1,18 @@
+# Featured posts configuration for homepage
+# Add or remove posts as needed (3-4 recommended for best layout)
+# The slug should match the post filename without the date and .md extension
+# Example: for "2026-04-28-zero-to-one-peter-thiel.md" use "zero-to-one-peter-thiel"
+
+posts:
+  - slug: "zero-to-one-peter-thiel"
+    highlight: "A must-read on building innovative companies that create new things"
+
+  - slug: "the-lean-startup-eric-ries"
+    highlight: "Essential insights on building successful startups through validated learning"
+
+  - slug: "finishing-uefa-c-coaching-course"
+    highlight: "My journey through football coaching certification and what I learned"
+
+  # Uncomment to add a 4th featured post:
+  # - slug: "building-a-second-brain-tiago-forte"
+  #   highlight: "How to organize your digital life and unlock your creative potential"
