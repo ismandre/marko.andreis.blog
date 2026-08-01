@@ -81,11 +81,17 @@
   svg {
     width: 28px;
     height: 28px;
+    fill: currentColor;
 
     @media (min-width: $on-tablet) {
       width: 32px;
       height: 32px;
     }
+  }
+
+  // Ensure title elements don't interfere with layout
+  title {
+    display: none;
   }
 }
 

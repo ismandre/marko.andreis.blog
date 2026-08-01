@@ -48,6 +48,18 @@ social_links:
   - name: Goodreads
     url: https://goodreads.com/marko-andreis
     icon: goodreads
+  - name: Instagram
+    url: https://instagram.com/andreismarko
+    icon: instagram
+  - name: Facebook
+    url: https://facebook.com/marko-andreis
+    icon: facebook
+  - name: Spotify
+    url: https://open.spotify.com/user/excjchtcg5mpb35s00jo85k0v?si=zK9XG2-hRhGD6asTp7kwPA
+    icon: spotify
+  - name: RSS
+    url: /feed.xml
+    icon: rss
   - name: Email
     url: mailto:ismarkoandre@gmail.com
     icon: email
