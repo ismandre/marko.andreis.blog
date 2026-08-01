@@ -17,13 +17,13 @@ main.home {
   font-weight: bold;
 
   a {
-    color: $text-color;
+    color: $heading-color;
     text-decoration: none;
     transition: color 0.2s ease-in-out;
 
     &:hover,
     &:focus {
-      color: $brand-color;
+      color: $accent-color;
     }
   }
 
@@ -69,16 +69,16 @@ main.home {
 
 .featured-post__link {
   display: inline-block;
-  color: $text-color;
+  color: $accent-color;
   text-decoration: none;
   font-weight: 500;
   font-size: 0.95rem;
-  border-bottom: 2px solid $brand-color;
+  border-bottom: 2px solid $accent-color;
   transition: all 0.2s ease-in-out;
 
   &:hover,
   &:focus {
-    color: $brand-color;
+    color: $accent-hover-color;
     border-bottom-color: transparent;
   }
 

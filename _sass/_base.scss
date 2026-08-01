@@ -1,9 +1,25 @@
 body {
-  background: $brand-color;
+  background: $background-color;
   color: $text-color;
   font-family: $font-family;
   font-size: 1.3125em;
   line-height: 1.5;
+}
+
+// Text Selection
+::selection {
+  background-color: $selection-color;
+  color: $brand-dark;
+}
+
+// Headings use Claret Burgundy
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: $heading-color;
 }
 
 h1 {
@@ -52,19 +68,34 @@ strong {
   font-weight: bold;
 }
 
+// Links use Burnt Orange
 a {
-  color: $text-color;
+  color: $accent-color;
+  transition: color 0.2s ease-in-out;
 }
 
+a:hover,
 a:focus {
-  outline: 1px dashed $text-color;
+  color: $accent-hover-color;
 }
 
+// Keyboard focus states
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid $accent-color;
+  outline-offset: 3px;
+}
+
+// Blockquotes with orange left border
 blockquote {
   margin: 2em auto;
-  opacity: .8;
+  border-left: 4px solid $accent-color;
+  padding-left: 1em;
+  color: $brand-soft;
+  background-color: rgba(85, 39, 50, 0.04);
+
   > * {
-    padding: 0 3em;
+    padding: 0 2em 0 1em;
   }
 }
 
@@ -81,6 +112,7 @@ p > cite {
   text-align: right;
 }
 
+// Dividers use Soft Silver-Rose
 hr {
   border: 0;
   height: 0;
@@ -105,6 +137,7 @@ figcaption {
   text-align: center;
   margin-bottom: 2em;
   opacity: .7;
+  color: $muted-text-color;
 }
 
 .divided::after {
@@ -122,8 +155,10 @@ figcaption {
   font-size: 2em;
   margin-bottom: 2em;
   text-align: center;
+  color: $heading-color;
 }
 
+// Post metadata uses Muted Plum
 .post-date {
   color: $muted-text-color;
   display: block;
@@ -139,10 +174,21 @@ figcaption {
   margin: 0 auto 2em;
   padding: 0 2em;
   text-align: center;
+  color: $muted-text-color;
+
+  a {
+    color: $border-color;
+
+    &:hover,
+    &:focus {
+      color: $accent-color;
+    }
+  }
 }
 
 .skip-navigation {
   background: $brand-color;
+  color: $background-color;
   border: 1px dashed transparent;
   display: block;
   font-size: .875em;
@@ -154,8 +200,8 @@ figcaption {
   text-transform: uppercase;
   &:hover,
   &:focus {
-    background: lighten($brand-color, 2.5%);
-    border-color: $text-color;
+    background: lighten($brand-color, 5%);
+    border-color: $accent-color;
     margin-top: 0;
   }
 }

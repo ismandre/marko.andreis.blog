@@ -1,10 +1,61 @@
-$brand-color:         #fede00;
-$highlight:           lighten($brand-color, 35%);
-$text-color:          #0b0404;
-$muted-text-color:    #64644B;
-$font-family:         "EB Garamond", Garamond, "Times New Roman", serif;
+// ============================================
+// FC BARCELONA 2017-18 THIRD KIT COLOR PALETTE
+// ============================================
+// Inspired by the deep burgundy and orange accents
+// of the Barcelona third kit. Designed for editorial
+// reading with warm, sophisticated tones.
 
-$on-bigphone:         375px;
-$on-tablet:           768px;
-$on-laptop:           960px;
-$on-desktop:          1200px;
+// Core Brand Colors
+// ---------------------------------------------
+$deep-garnet:        #2D0F19;  // Main text, dark surfaces
+$claret-burgundy:    #40151E;  // Primary brand, headings, masthead
+$muted-plum:         #552732;  // Metadata, secondary text, tags
+$burnt-orange:       #EF6332;  // Links, accents, hover states
+$soft-silver-rose:   #D8C8C8;  // Borders, dividers, disabled states
+
+// Supporting Neutrals
+// ---------------------------------------------
+$paper-background:   #F7F2EF;  // Main page background
+$surface-background: #FFFDFC;  // Article/card surfaces
+$code-background:    #F1E8E6;  // Code blocks, inline code
+$accent-hover:       #D94F22;  // Darker orange for hover/focus
+$muted-text:         #6B4A53;  // Subtle text, captions, dates
+$selection-color:    #F4B29A;  // Text selection highlight
+
+// Semantic Color Mappings
+// ---------------------------------------------
+// These provide semantic naming for easier maintenance
+
+// Backgrounds
+$background-color:   $paper-background;
+$surface-color:      $surface-background;
+$code-bg-color:      $code-background;
+
+// Text
+$text-color:         $deep-garnet;
+$heading-color:      $claret-burgundy;
+$muted-text-color:   $muted-text;
+
+// Brand
+$brand-color:        $claret-burgundy;
+$brand-dark:         $deep-garnet;
+$brand-soft:         $muted-plum;
+
+// Accents
+$accent-color:       $burnt-orange;
+$accent-hover-color: $accent-hover;
+
+// UI Elements
+$border-color:       $soft-silver-rose;
+$highlight:          lighten($accent-color, 35%);
+
+// Typography
+// ---------------------------------------------
+$font-family:        "EB Garamond", Garamond, "Times New Roman", serif;
+
+// Responsive Breakpoints
+// ---------------------------------------------
+$on-bigphone:        375px;
+$on-tablet:          768px;
+$on-laptop:          960px;
+$on-desktop:         1200px;

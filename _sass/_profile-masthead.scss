@@ -15,7 +15,7 @@
   border-radius: 50%;
   object-fit: cover;
   display: inline-block;
-  border: 2px solid $brand-color;
+  border: 3px solid $accent-color;
 
   @media (min-width: $on-tablet) {
     width: 100px;
@@ -61,7 +61,7 @@
 
   &:hover,
   &:focus {
-    color: $brand-color;
+    color: $accent-color;
     transform: translateY(-2px);
   }
 
@@ -128,13 +128,13 @@
 
   &:hover,
   &:focus {
-    background-color: rgba($brand-color, 0.2);
+    background-color: rgba($accent-color, 0.15);
     color: $text-color;
   }
 
   &.active {
-    background-color: $brand-color;
-    color: $text-color;
+    background-color: $accent-color;
+    color: $surface-color;
     font-weight: bold;
   }
 
