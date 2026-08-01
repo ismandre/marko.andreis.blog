@@ -1,6 +1,6 @@
 .post {
   background: $surface-color;
-  margin: 2em auto;
+  margin: 0.5em auto 2em;
   max-width: 60rem;
   padding: 2em 0;
   box-shadow: 12px 18px 24px rgba($brand-dark, .08);
@@ -16,7 +16,7 @@
 .post > h1 {
   font-size: 2em;
   max-width: 48rem;
-  padding: 2em 1em;
+  padding: 1em 1em 2em;
   text-align: center;
 }
 
