@@ -1,16 +1,19 @@
 .post-list {
   margin: 1em 0;
   list-style: none;
-  &:hover,
-  &:focus-within {
-    .post-link {
-      opacity: .6;
-    }
-  }
+  padding: 0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-.post-list li {
-  margin-bottom: 1em;
+.post-list__item {
+  margin-bottom: 2.5rem;
+  padding: 0 1rem;
+
+  @media (min-width: $on-tablet) {
+    margin-bottom: 3rem;
+  }
 }
 
 .post-link {
@@ -49,6 +52,78 @@
 
 .post-link__title + .post-link__excerpt {
   opacity: .6;
+}
+
+// Post Preview (Featured Post Style for All Posts)
+.post-preview {
+  text-align: left;
+}
+
+.post-preview__title {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+
+    &:hover,
+    &:focus {
+      color: $brand-color;
+    }
+  }
+
+  @media (min-width: $on-tablet) {
+    font-size: 2rem;
+  }
+}
+
+.post-preview__meta {
+  font-size: 0.85rem;
+  color: $muted-text-color;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+
+  @media (min-width: $on-tablet) {
+    font-size: 0.9rem;
+  }
+}
+
+.post-preview__excerpt {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: $text-color;
+  margin-bottom: 1rem;
+
+  @media (min-width: $on-tablet) {
+    font-size: 1.05rem;
+  }
+}
+
+.post-preview__link {
+  display: inline-block;
+  color: $text-color;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border-bottom: 2px solid $brand-color;
+  transition: all 0.2s ease-in-out;
+
+  &:hover,
+  &:focus {
+    color: $brand-color;
+    border-bottom-color: transparent;
+  }
+
+  @media (min-width: $on-tablet) {
+    font-size: 1rem;
+  }
 }
 
 .post-pagination {

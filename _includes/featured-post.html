@@ -1,0 +1,35 @@
+{% if site.posts.size > 0 %}
+{% assign featured = site.posts.first %}
+<article class="featured-post">
+  <h2 class="featured-post__title">
+    <a href="{{ featured.url | relative_url }}">{{ featured.title }}</a>
+  </h2>
+
+  <div class="featured-post__meta">
+    <time datetime="{{ featured.date | date_to_xmlschema }}">
+      {{ featured.date | date: "%d %B %Y" }}
+    </time>
+    <span class="meta-separator">•</span>
+    <span class="reading-stats">
+      {% assign words = featured.content | number_of_words %}
+      {{ words }} words
+    </span>
+    <span class="meta-separator">•</span>
+    <span class="reading-time">
+      {% assign reading_time = words | divided_by: 200 %}
+      {% if reading_time == 0 %}{% assign reading_time = 1 %}{% endif %}
+      {{ reading_time }} min read
+    </span>
+  </div>
+
+  {% if featured.excerpt %}
+  <div class="featured-post__excerpt">
+    {{ featured.excerpt | strip_html | truncatewords: 40 }}
+  </div>
+  {% endif %}
+
+  <a href="{{ featured.url | relative_url }}" class="featured-post__link">
+    Continue reading →
+  </a>
+</article>
+{% endif %}

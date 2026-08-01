@@ -1,19 +1,34 @@
-<li>
-  <a href="{{ post.url | absolute_url }}" class="post-link">
-    <div class="post-link__heading">
-      {% unless post.title == "" %}
-          <h1 class="post-link__title">      
-            {{ post.title }}
-          </h1>
-      {% else %}
-        {% include post-excerpt.html %}
-      {% endunless %}
-      {% if post.title != "" and site.show_excerpts == true %}
-        {% include post-excerpt.html %}
-      {% endif %}
+<li class="post-list__item">
+  <article class="post-preview">
+    <h2 class="post-preview__title">
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </h2>
+
+    <div class="post-preview__meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">
+        {{ post.date | date: "%d %B %Y" }}
+      </time>
+      <span class="meta-separator">•</span>
+      <span class="reading-stats">
+        {% assign words = post.content | number_of_words %}
+        {{ words }} words
+      </span>
+      <span class="meta-separator">•</span>
+      <span class="reading-time">
+        {% assign reading_time = words | divided_by: 200 %}
+        {% if reading_time == 0 %}{% assign reading_time = 1 %}{% endif %}
+        {{ reading_time }} min read
+      </span>
     </div>
-    <span class="post-date">
-      {{ post.date | date: "%b %-d, '%y" }}
-    </span>
-  </a>
+
+    {% if post.excerpt %}
+    <div class="post-preview__excerpt">
+      {{ post.excerpt | strip_html | truncatewords: 40 }}
+    </div>
+    {% endif %}
+
+    <a href="{{ post.url | relative_url }}" class="post-preview__link">
+      Continue reading →
+    </a>
+  </article>
 </li>

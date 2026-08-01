@@ -33,6 +33,25 @@ social:
 
 github_username: ismandre
 
+# Profile masthead settings
+profile_image: /assets/images/about_image.webp
+tagline: "Thoughts on software engineering, technology, football, and life experiences."
+
+# Social media links for masthead
+social_links:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/marko-andreis/
+    icon: linkedin
+  - name: GitHub
+    url: https://github.com/ismandre
+    icon: github
+  - name: Goodreads
+    url: https://goodreads.com/marko-andreis
+    icon: goodreads
+  - name: Email
+    url: mailto:ismarkoandre@gmail.com
+    icon: email
+
 # Build settings
 markdown: kramdown
 permalink: /:slug.html
