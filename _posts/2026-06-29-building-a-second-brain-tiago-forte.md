@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "Building a Second Brain"
 date: 2026-06-29
+excerpt: Tiago had a personal health issue which motivated him to start collecting notes about his condition and improve his health. This continued with him collecting notes and files not only for his personal use but also for consulting projects he worked on. He started to realise that these notes could be a business asset as well...
 ---
 
 ## 01 Where It All Started

@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "The Lean Startup"
 date: 2026-04-28
+excerpt: "A book about lean startup methodology"
 ---
 
 **Author:** Eric Ries <br>

@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "Venture Deals"
 date: 2026-05-08
+excerpt: This process is not just about the entrepreneur and the venture capitalist. There is a whole bunch of people involved in the financing deal...
 ---
 
 **Authors:** Brad Feld, Jason Mendelson <br>

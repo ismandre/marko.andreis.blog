@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "Zero to One"
 date: 2026-04-28
+excerpt: "Book opens up with a thought-provoking question: What important truth do very few people agree with you on? A good answer takes the following form: Most people believe in x, but the truth is opposite of x. The answers to this question are the closest we can get to looking into future..."
 ---
 
 **Author:** Peter Thiel <br>

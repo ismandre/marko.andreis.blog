@@ -3,6 +3,7 @@ layout: post
 category: experiences
 title: "Finishing UEFA C Coaching Course"
 date: 2026-04-21
+excerpt: Ball. Checked. Whistle. Checked. Boots. Checked. Stopwatch. Checked. It's 10:12 a.m., 1st of April (yeah, I know). I am going towards my car. In one hand, a fresh print of a solution to conditioning training exercise. In the other, a backpack with...
 ---
 
 

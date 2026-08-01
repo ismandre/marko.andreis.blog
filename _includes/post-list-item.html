@@ -23,7 +23,7 @@
 
     {% if post.excerpt %}
     <div class="post-preview__excerpt">
-      {{ post.excerpt | strip_html | truncatewords: 40 }}
+      {{ post.excerpt | strip_html }}
     </div>
     {% endif %}
 

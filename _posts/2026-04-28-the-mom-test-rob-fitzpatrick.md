@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "The Mom Test"
 date: 2026-05-05
+excerpt: The name of the book comes from a typical startup-in-the-making situation. You come up with an idea and ask your mother whether that idea sounds good to her. Your mom will, to protect your feelings, acknowledgingly say yes and you will leave the conversation with the impression that the idea is really a potential to build a business around...
 ---
 
 Author: Rob Fitzpatrick <br>

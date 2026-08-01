@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "Never Split the Difference"
 date: 2026-04-28
+excerpt: "A book about negotiation and communication strategies."
 ---
 
 **Author:** Chris Voss <br>

@@ -3,6 +3,7 @@ layout: post
 category: books
 title: "Pitch Anything"
 date: 2026-04-28
+excerpt: "A book about pitching"
 ---
 
 **Author:** Oren Klaff <br>
