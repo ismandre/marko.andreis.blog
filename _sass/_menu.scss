@@ -22,7 +22,10 @@
   font-variant: small-caps;
   margin: 0;
   &.active a {
-    text-decoration: underline;
+    background-color: $accent-color;
+    color: $surface-color;
+    font-weight: bold;
+    border-radius: 4px;
   }
 }
 

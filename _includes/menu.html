@@ -1,15 +1,18 @@
 {% assign menu = site.data.menu %}
 
 {% if menu %}
+  <!-- DEBUG: page.url = {{ page.url }} -->
   <nav class="site-navigation" role="navigation">
     <ul>
-      <li>
+      <li {% if page.url == '/' or page.url == '/index.html' %}class="active"{% endif %}>
         <a href="{{ '/' | prepend: site.baseurl }}">
           Home
         </a>
       </li>
     {% for item in site.data.menu %}
-      <li {% if page.url == item.url %}class="active"{% endif %}>
+      {% assign item_path = item.url | remove: '.html' | remove: '/' %}
+      {% assign page_path = page.url | remove: '.html' | remove: '/' %}
+      <li {% if page_path == item_path or page.url == item.url %}class="active"{% endif %}>
         {% if item.url contains 'http' %}
           <a href="{{ item.url }}">
             {{ item.title }}
